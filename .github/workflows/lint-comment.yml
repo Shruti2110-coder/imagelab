@@ -166,7 +166,7 @@ jobs:
               if (eslintFailed || prettierFailed) {
                 let s = '### Frontend\n\n';
                 if (eslintFailed) s += '- **ESLint:** Run `npx eslint --fix .` in `imagelab-frontend/`\n';
-                if (prettierFailed) s += '- **Prettier:** Run `npx prettier --write "src/**/*.{ts,tsx,js,jsx,json,css}"` in `imagelab-frontend/`\n';
+                if (prettierFailed) s += '- **Prettier:** Run `npx prettier --write "{src,tests}/**/*.{ts,tsx,js,jsx,json,css}"` in `imagelab-frontend/`\n';
                 sections.push(s);
               }
 
